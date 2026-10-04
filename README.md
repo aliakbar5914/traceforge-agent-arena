@@ -327,15 +327,7 @@ cp .env.example .env                               # Windows: Copy-Item .env.exa
 .venv/bin/python evaluation/compare_models.py
 ```
 
-## 16. Deploy on Render
-
-1. Push this folder to a **private** GitHub repository and invite the instructor.
-2. In Render: New → Web Service → connect the repo, Python runtime, free plan.
-3. Build: `pip install -r requirements.txt`. Start: `uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1`. Health check: `/health`.
-4. Add `GEMINI_API_KEY` as a **secret environment variable** (never in code or `.env.example`). `render.yaml` already sets the model names.
-5. From outside your laptop, check `/health`, `/arena/manifest`, and `POST /arena/run` through `/docs`.
-
-## 17. Limitations
+## 16. Limitations
 
 - **Free hosting** may sleep after inactivity (the first request is slow) and restarts at any time.
 - **Chat history is in memory**: lost on restart, which is why a single worker is required.
