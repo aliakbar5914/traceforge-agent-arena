@@ -6,6 +6,7 @@ folder. Nothing here can touch a real system.
 import asyncio
 import json
 import re
+import os
 from dataclasses import dataclass, field
 from datetime import datetime, time, timezone
 from functools import lru_cache
@@ -17,7 +18,7 @@ from app.config import ROOT, settings
 from app.models import TOOL_NAMES, Contract, Priority, Route, ToolTrace, describe_errors
 
 DATA_PATH = ROOT / 'data' / 'sample_data.json'
-SANDBOX_ROOT = ROOT / 'sandbox'
+SANDBOX_ROOT = Path(os.getenv('TRACEFORGE_SANDBOX_ROOT', str(ROOT / 'sandbox')))
 
 
 class ToolRejected(Exception):
