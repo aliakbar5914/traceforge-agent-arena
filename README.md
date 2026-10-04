@@ -9,7 +9,7 @@ fail, text is hostile, or limits are reached.
 
 | | |
 |---|---|
-| Live interface | `TODO: https://YOUR-APP.onrender.com/` |
+| Live interface | `https://traceforge-agent-arena.vercel.app/ ` |
 | Health / Manifest / Arena | `/health` · `/arena/manifest` · `POST /arena/run` |
 | API docs | `/docs` |
 | Default model | `gemini-3.5-flash-lite` (alternative: `gemini-3.5-flash`) |
