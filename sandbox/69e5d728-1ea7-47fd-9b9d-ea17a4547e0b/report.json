@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Investigate unauthorized access to payroll_2026.xlsx by sara.ahmed on device DEV-B1.",
+  "timeline": [
+    "2026-10-01T09:02:00: Sara Ahmed logged in successfully from Lahore (IP 10.0.2.20).",
+    "2026-10-01T09:30:00: Sara Ahmed accessed /finance/q3_report.xlsx.",
+    "2026-10-02T09:05:00: Sara Ahmed logged in successfully from Lahore (IP 10.0.2.20).",
+    "2026-10-02T09:40:00: Sara Ahmed accessed sensitive file /finance/payroll_2026.xlsx.",
+    "2026-10-02T10:00:00: Sara Ahmed accessed /finance/vendor_list.xlsx."
+  ],
+  "evidence": [
+    "Sara Ahmed accessed payroll_2026.xlsx on 2026-10-02 despite lacking proper authorization.",
+    "Login records show successful authentication from IP 10.0.2.20 on DEV-B1."
+  ],
+  "unknowns": [
+    "Whether credentials were compromised or if this is an internal permissions misconfiguration."
+  ]
+}

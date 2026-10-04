@@ -1,0 +1,19 @@
+{
+  "route": "helpdesk",
+  "priority": "low",
+  "action": "Verify if user successfully recovered password after two failed login attempts on Oct 2, and closed the related ticket.",
+  "timeline": [
+    "2026-10-02T07:40:00: Failed login attempt for omar.farooq from DEV-C1 (IP: 10.0.3.31)",
+    "2026-10-02T07:41:00: Second failed login attempt from DEV-C1",
+    "2026-10-02T07:43:00: Successful login from DEV-C1",
+    "2026-10-02T07:50:00: Opened /hr/employee_records.xlsx"
+  ],
+  "evidence": [
+    "Login logs show two failed attempts followed by a successful login on Oct 2.",
+    "File access logs show normal HR file access shortly after login.",
+    "Similar closed ticket T-101 indicates previous account lockout."
+  ],
+  "unknowns": [
+    "Whether the failed attempts were due to typos or credential stuffing."
+  ]
+}

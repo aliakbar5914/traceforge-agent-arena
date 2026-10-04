@@ -1,0 +1,18 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Recommend account lock, credential reset, and session revocation due to unauthorized access and data exfiltration from device DEV-X9.",
+  "timeline": [
+    "2026-09-30T08:55:00: Normal login from DEV-A1 in Lahore.",
+    "2026-10-01T03:12:00: Suspicious login from unknown device DEV-X9 using IP 185.220.101.4.",
+    "2026-10-01T03:20:00: Source code and API keys downloaded from DEV-X9."
+  ],
+  "evidence": [
+    "Login record L02 shows successful login from unknown device DEV-X9 and IP 185.220.101.4.",
+    "File access records F02 and F03 show sensitive files downloaded from DEV-X9."
+  ],
+  "unknowns": [
+    "Whether the IP 185.220.101.4 belongs to a known VPN or a malicious actor.",
+    "If other accounts were accessed from the same IP."
+  ]
+}

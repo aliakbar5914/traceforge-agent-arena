@@ -1,0 +1,18 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Escalate to security team for credential compromise and unauthorized data exfiltration from device DEV-X9.",
+  "timeline": [
+    "2026-09-30: Normal login from DEV-A1 in Lahore.",
+    "2026-10-01: Suspicious login from DEV-X9 using Tor IP 185.220.101.4 at 03:12.",
+    "2026-10-01: Sensitive files downloaded (/eng/source_code.zip, /eng/api_keys.txt) from DEV-X9."
+  ],
+  "evidence": [
+    "Login records show login from unknown device DEV-X9 and IP 185.220.101.4.",
+    "File access logs show downloads of source_code.zip and api_keys.txt from DEV-X9."
+  ],
+  "unknowns": [
+    "Identity of the actor behind the DEV-X9 login.",
+    "Whether other accounts were accessed."
+  ]
+}

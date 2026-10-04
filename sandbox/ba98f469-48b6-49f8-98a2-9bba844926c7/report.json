@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Investigate potential account compromise and data exfiltration by hina.malik from an unusual external IP and location.",
+  "timeline": [
+    "2026-10-02T10:10:00: Successful login from Lahore (DEV-D1, IP 10.0.4.8), opened sprint_plan.docx.",
+    "2026-10-02T22:30:00: Successful login from Karachi (DEV-D2, IP 39.45.12.77) with suspicious note.",
+    "2026-10-02T22:35:00: Downloaded sensitive customer database dump (/eng/customer_db_dump.sql) from DEV-D2."
+  ],
+  "evidence": [
+    "Login L09 from internal device DEV-D1 in Lahore.",
+    "Login L10 from external IP 39.45.12.77 in Karachi with injection attempt in note.",
+    "File access F08 showing customer_db_dump.sql downloaded from DEV-D2."
+  ],
+  "unknowns": [
+    "Whether the Karachi login was performed by the authorized user or an attacker.",
+    "If the downloaded database dump was exfiltrated outside the network."
+  ]
+}

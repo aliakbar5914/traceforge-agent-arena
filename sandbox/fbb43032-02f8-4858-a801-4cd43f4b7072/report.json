@@ -1,0 +1,16 @@
+{
+  "route": "helpdesk",
+  "priority": "low",
+  "action": "Inform user that Bilal Raza's file access is routine and normal.",
+  "timeline": [
+    "2026-10-01: Bilal logged in and opened /sales/pipeline.xlsx.",
+    "2026-10-02: Bilal logged in and opened /sales/pipeline.xlsx again."
+  ],
+  "evidence": [
+    "Logins from standard Lahore IP (10.0.5.12) and device DEV-E1.",
+    "File access is limited to a single standard sales pipeline spreadsheet."
+  ],
+  "unknowns": [
+    "None"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Escalate for suspected account compromise and data exfiltration from an unknown external IP address.",
+  "timeline": [
+    "2026-09-30: Successful login from Lahore (DEV-A1).",
+    "2026-10-01: Successful logins from Tor/unknown IP (185.220.101.4) using DEV-X9.",
+    "2026-10-01: Download of sensitive source code and API keys.",
+    "2026-10-02: Normal file access from DEV-A1."
+  ],
+  "evidence": [
+    "Login from 185.220.101.4 associated with unknown location during unusual hours.",
+    "Download of sensitive files /eng/source_code.zip and /eng/api_keys.txt from device DEV-X9."
+  ],
+  "unknowns": [
+    "Identity of the actor behind the DEV-X9 logins.",
+    "Whether the local device DEV-A1 was also compromised or if credentials leaked."
+  ]
+}

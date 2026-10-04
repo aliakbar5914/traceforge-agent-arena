@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Recommend account lockout, password reset, and device revocation for DEV-X9 due to suspicious unauthorized access and data exfiltration.",
+  "timeline": [
+    "2026-09-30T08:55:00: Normal login from DEV-A1 in Lahore.",
+    "2026-10-01T03:12:00: Suspicious login from unknown device DEV-X9 via IP 185.220.101.4.",
+    "2026-10-01T03:20:00: Sensitive file /eng/source_code.zip downloaded from DEV-X9.",
+    "2026-10-01T03:22:00: Sensitive file /eng/api_keys.txt downloaded from DEV-X9."
+  ],
+  "evidence": [
+    "Login from unrecognized device DEV-X9 using an unknown location IP (185.220.101.4) at 03:12.",
+    "Download of source code and API keys from DEV-X9 shortly after the suspicious login."
+  ],
+  "unknowns": [
+    "Exact identity of the individual operating DEV-X9.",
+    "Whether credentials were stolen via phishing, infostealer, or compromised session."
+  ]
+}

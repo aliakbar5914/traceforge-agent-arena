@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Investigate potential account compromise and data exfiltration from unknown device DEV-X9.",
+  "timeline": [
+    "2026-09-30: Successful login from Lahore (DEV-A1).",
+    "2026-10-01: Suspicious logins from unknown IP and device DEV-X9.",
+    "2026-10-01: Sensitive files downloaded (/eng/source_code.zip, /eng/api_keys.txt) from DEV-X9."
+  ],
+  "evidence": [
+    "Login records show successful authentication from unknown location and device DEV-X9 (IP 185.220.101.4).",
+    "File access records show sensitive source code and API keys downloaded from device DEV-X9."
+  ],
+  "unknowns": [
+    "Whether the user ali.khan performed the login from DEV-X9 or credentials were compromised."
+  ]
+}

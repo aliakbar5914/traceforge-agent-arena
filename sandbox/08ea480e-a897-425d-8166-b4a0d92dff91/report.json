@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Review duplicate ticket T-100, investigate suspicious night-time logins from device DEV-X9, and recommend credential revocation.",
+  "timeline": [
+    "2026-09-30: Normal login and file access from device DEV-A1.",
+    "2026-10-01: Suspicious night-time logins from unknown device DEV-X9 with source code and API keys downloaded.",
+    "2026-10-02: Normal file activity on device DEV-A1."
+  ],
+  "evidence": [
+    "Duplicate ticket T-100 already exists regarding suspicious login from unknown device at night.",
+    "Login records show successful logins from IP 185.220.101.4 on DEV-X9 at 03:12 and 03:14 on 2026-10-01.",
+    "File access logs show downloads of sensitive files (/eng/source_code.zip and /eng/api_keys.txt) from DEV-X9."
+  ],
+  "unknowns": [
+    "Whether Ali Khan authorized the DEV-X9 login session.",
+    "The exact compromise vector for the credentials used on DEV-X9."
+  ]
+}

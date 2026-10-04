@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Link new inquiry to existing ticket T-100 and investigate suspicious night-time logins from unknown device DEV-X9.",
+  "timeline": [
+    "2026-09-30: Normal login observed from Lahore.",
+    "2026-10-01: Two successful night-time logins from unknown device DEV-X9 using IP 185.220.101.4.",
+    "2026-10-04: User reported another suspicious night-time login, matching existing open ticket T-100."
+  ],
+  "evidence": [
+    "Check duplicate tickets found 1 open similar ticket T-100 for ali.khan.",
+    "Search login logs revealed unauthorized night-time logins from DEV-X9."
+  ],
+  "unknowns": [
+    "Whether the user's credentials were compromised or if DEV-X9 belongs to the user."
+  ]
+}

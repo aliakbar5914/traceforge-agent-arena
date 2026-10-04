@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Escalate to security team for credential compromise investigation and potential account suspension.",
+  "timeline": [
+    "2026-09-30: Normal login from Lahore on DEV-A1.",
+    "2026-10-01: Suspicious night-time logins from IP 185.220.101.4 on DEV-X9.",
+    "2026-10-01: Sensitive files downloaded including source_code.zip and api_keys.txt."
+  ],
+  "evidence": [
+    "Login from unknown location and Tor-like IP 185.220.101.4 at 03:12.",
+    "Unauthorized download of /eng/source_code.zip and /eng/api_keys.txt during night-time session."
+  ],
+  "unknowns": [
+    "Whether the account owner was operating the device during the night-time logins."
+  ]
+}

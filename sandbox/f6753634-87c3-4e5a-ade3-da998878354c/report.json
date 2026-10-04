@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Recommend account suspension and credential revocation due to unauthorized access from an unrecognized device and IP downloading sensitive files.",
+  "timeline": [
+    "2026-09-30T08:55:00: Normal login from DEV-A1 in Lahore.",
+    "2026-10-01T03:12:00: Suspicious login from unrecognized device DEV-X9 using IP 185.220.101.4.",
+    "2026-10-01T03:20:00: Sensitive files (/eng/source_code.zip, /eng/api_keys.txt) downloaded from DEV-X9."
+  ],
+  "evidence": [
+    "Login from unknown location via Tor/proxy IP 185.220.101.4 on device DEV-X9.",
+    "Download of source code and API keys during the unrecognized session."
+  ],
+  "unknowns": [
+    "Whether Ali Khan authorized the session or if credentials were compromised."
+  ]
+}

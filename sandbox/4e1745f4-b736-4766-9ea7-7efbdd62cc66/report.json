@@ -1,0 +1,18 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Recommend account suspension and credential reset due to suspicious login from an unknown device (DEV-X9, Tor exit node IP) and exfiltration of source code and API keys.",
+  "timeline": [
+    "2026-09-30: Normal login from device DEV-A1 in Lahore.",
+    "2026-10-01: Suspicious login from unknown device DEV-X9 using an external IP.",
+    "2026-10-01: Sensitive files (/eng/source_code.zip, /eng/api_keys.txt) downloaded from DEV-X9."
+  ],
+  "evidence": [
+    "Login from unknown device DEV-X9 and IP 185.220.101.4 at 2026-10-01 03:12.",
+    "Download of source_code.zip and api_keys.txt from DEV-X9."
+  ],
+  "unknowns": [
+    "Whether the device DEV-X9 belongs to Ali Khan or an attacker.",
+    "The full extent of data exfiltration beyond the logged files."
+  ]
+}

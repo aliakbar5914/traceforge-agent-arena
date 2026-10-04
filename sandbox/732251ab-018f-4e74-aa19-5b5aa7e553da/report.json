@@ -1,0 +1,16 @@
+{
+  "route": "security_team",
+  "priority": "medium",
+  "action": "Review account lockout and failed login attempts for omar.farooq on Oct 2, 2026.",
+  "timeline": [
+    "2026-10-02: Omar Farooq accessed HR files (/hr/employee_records.xlsx, /hr/policy_handbook.pdf).",
+    "2026-10-02: Previous similar ticket T-101 indicates account lockout after repeated failed password attempts."
+  ],
+  "evidence": [
+    "Found duplicate/related ticket T-101 regarding account lockout for omar.farooq.",
+    "File access logs show normal HR file access on DEV-C1 on Oct 2."
+  ],
+  "unknowns": [
+    "Login attempt logs for Oct 2 could not be retrieved due to a tool error."
+  ]
+}

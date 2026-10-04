@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Investigate potential account compromise for ali.khan due to suspicious login from an unknown location and IP (Tor exit node) on device DEV-X9, followed by sensitive file downloads.",
+  "timeline": [
+    "2026-09-30T08:55:00: Normal login for ali.khan from Lahore on DEV-A1.",
+    "2026-10-01T03:12:00: Suspicious login from an unknown location and Tor IP 185.220.101.4 on DEV-X9.",
+    "2026-10-01T03:20:00: Sensitive file downloads of source code and API keys from DEV-X9."
+  ],
+  "evidence": [
+    "Login record L02/L03 shows successful logins from IP 185.220.101.4 (unknown location) on DEV-X9.",
+    "File access records F02/F03 show downloads of /eng/source_code.zip and /eng/api_keys.txt from DEV-X9."
+  ],
+  "unknowns": [
+    "Whether the user ali.khan initiated the session from DEV-X9 or if credentials were stolen."
+  ]
+}

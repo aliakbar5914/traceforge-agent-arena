@@ -1,0 +1,16 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Investigate potential account compromise for ali.khan due to suspicious login from unknown location and device DEV-X9 downloading sensitive files.",
+  "timeline": [
+    "2026-09-30: Normal login from Lahore on DEV-A1.",
+    "2026-10-01: Suspicious logins from IP 185.220.101.4 on DEV-X9, followed by downloads of source code and API keys."
+  ],
+  "evidence": [
+    "Login from unknown location using IP 185.220.101.4 on 2026-10-01.",
+    "Downloads of /eng/source_code.zip and /eng/api_keys.txt from DEV-X9."
+  ],
+  "unknowns": [
+    "Whether the user ali.khan performed the login on DEV-X9 or if credentials were stolen."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Investigate potential account compromise and data exfiltration from device DEV-X9; reference duplicate ticket T-100.",
+  "timeline": [
+    "2026-09-30: Normal login and file access by ali.khan from DEV-A1 in Lahore.",
+    "2026-10-01: Suspicious night-time logins from unknown device DEV-X9 and IP 185.220.101.4.",
+    "2026-10-01: Sensitive files downloaded including source_code.zip and api_keys.txt from DEV-X9.",
+    "2026-10-02: Normal file access on DEV-A1."
+  ],
+  "evidence": [
+    "Duplicate ticket T-100 exists for similar night-time login.",
+    "Login records show successful authentication from unknown location/device DEV-X9.",
+    "File access logs show downloads of sensitive engineering files during the suspicious session."
+  ],
+  "unknowns": [
+    "Whether Ali Khan authorized the DEV-X9 logins or if credentials were stolen."
+  ]
+}

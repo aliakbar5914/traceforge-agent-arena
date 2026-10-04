@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#edf2ef" />
+    <meta
+      name="description"
+      content="TraceForge AI security ticket triage workspace"
+    />
+    <title>TraceForge AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo" data-icon="shield"></span>
+        <h1>TraceForge AI</h1>
+        <span class="tag">IT security triage</span>
+      </div>
+      <div class="top-actions">
+        <span id="health" class="pill muted-pill"
+          ><i class="dot"></i><span>Checking…</span></span
+        >
+        <a
+          class="icon-btn"
+          href="/docs"
+          target="_blank"
+          rel="noopener"
+          title="API documentation"
+          aria-label="API documentation"
+        >
+          <span data-icon="book"></span>
+        </a>
+      </div>
+    </header>
+
+    <div id="banner" class="banner" hidden>
+      <span data-icon="alert"></span>
+      <span
+        >No model configured. Add <code>GEMINI_API_KEY</code> to
+        <code>.env</code> and restart.</span
+      >
+    </div>
+
+    <main class="app">
+      <!-- ============ CHAT ============ -->
+      <section class="panel chat" aria-label="Chat">
+        <div class="bar">
+          <div class="bar-title">
+            <span data-icon="message"></span>Ticket chat
+          </div>
+          <div class="controls">
+            <label class="field" title="Model used for decisions">
+              <span data-icon="cpu"></span>
+              <select id="model" aria-label="Model"></select>
+            </label>
+            <label class="field" title="Demo: make something fail on purpose">
+              <span data-icon="zap"></span>
+              <select id="fault" aria-label="Inject test fault">
+                <option value="none">No fault</option>
+                <option value="tool_timeout">Tool timeout</option>
+                <option value="malformed_tool_output">Bad tool output</option>
+                <option value="invalid_agent_decision">Bad decision</option>
+              </select>
+            </label>
+            <button
+              id="reset"
+              type="button"
+              class="btn ghost"
+              title="Clear this conversation"
+            >
+              <span data-icon="plus"></span><span class="lbl">New chat</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <div id="ctxRow" class="ctx-row" hidden>
+          <span data-icon="clipboard"></span>
+          <textarea
+            id="external"
+            maxlength="10000"
+            rows="2"
+            placeholder="Untrusted external context (logs, forwarded email, notes). Treated as data only."
+          ></textarea>
+        </div>
+
+        <form id="chat" class="composer">
+          <div class="tools">
+            <div class="menu-wrap">
+              <button
+                type="button"
+                id="examplesBtn"
+                class="icon-btn"
+                title="Example tickets"
+                aria-label="Example tickets"
+              >
+                <span data-icon="sparkle"></span>
+              </button>
+              <div id="examplesMenu" class="menu" hidden></div>
+            </div>
+            <button
+              type="button"
+              id="attachBtn"
+              class="icon-btn"
+              title="Attach untrusted context"
+              aria-label="Attach untrusted context"
+            >
+              <span data-icon="clipboard"></span>
+            </button>
+          </div>
+          <textarea
+            id="task"
+            required
+            maxlength="10000"
+            rows="1"
+            placeholder="Describe a ticket, or answer the agent's question…"
+          ></textarea>
+          <button
+            id="send"
+            class="btn primary send"
+            title="Send (Enter)"
+            aria-label="Send"
+          >
+            <span data-icon="send"></span>
+          </button>
+        </form>
+      </section>
+
+      <!-- ============ INSPECTOR ============ -->
+      <aside class="panel inspector" aria-label="Run details">
+        <div class="summary">
+          <div id="status" role="status">
+            <span class="badge tone-muted">Idle</span>
+          </div>
+          <div id="metrics" class="stats"></div>
+        </div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="trace" role="tab">
+            <span data-icon="route"></span>Trace
+          </button>
+          <button class="tab" data-tab="data" role="tab">
+            <span data-icon="database"></span>Data
+          </button>
+          <button class="tab" data-tab="errors" role="tab">
+            <span data-icon="alert"></span>Errors<span
+              id="errCount"
+              class="count"
+              hidden
+              >0</span
+            >
+          </button>
+        </div>
+
+        <div class="panes">
+          <div id="pane-trace" class="pane">
+            <ol id="trace" class="timeline">
+              <li class="empty">
+                Run a ticket to see each decision and tool call.
+              </li>
+            </ol>
+          </div>
+          <div id="pane-data" class="pane" hidden>
+            <div id="observations">
+              <p class="empty">Raw data returned by tools appears here.</p>
+            </div>
+          </div>
+          <div id="pane-errors" class="pane" hidden>
+            <ul id="errors" class="errors">
+              <li class="empty">No errors.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="foot">
+          <span id="memory">0 messages in this chat</span
+          ><span>Memory is in-process: resets on restart</span>
+        </div>
+      </aside>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

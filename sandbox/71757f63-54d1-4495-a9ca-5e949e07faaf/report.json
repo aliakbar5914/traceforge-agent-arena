@@ -1,0 +1,19 @@
+{
+  "route": "helpdesk",
+  "priority": "low",
+  "action": "Review account security with user as standard password retry observed followed by successful login.",
+  "timeline": [
+    "2026-10-02T07:40:00: Failed login for omar.farooq from Lahore IP 10.0.3.31 on DEV-C1.",
+    "2026-10-02T07:41:00: Second failed login for omar.farooq.",
+    "2026-10-02T07:43:00: Successful login for omar.farooq.",
+    "2026-10-02T07:50:00: Accessed /hr/employee_records.xlsx.",
+    "2026-10-02T08:05:00: Accessed /hr/policy_handbook.pdf."
+  ],
+  "evidence": [
+    "Two initial failed logins followed by a successful login from the same device and IP.",
+    "Subsequent file access to HR employee records and policy handbook."
+  ],
+  "unknowns": [
+    "Reason for initial failed logins (likely typo)."
+  ]
+}

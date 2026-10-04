@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Investigate potential account compromise of ali.khan from unknown Tor exit IP 185.220.101.4 and unauthorized download of source code and API keys.",
+  "timeline": [
+    "2026-09-30T08:55:00: Successful login for ali.khan from Lahore on DEV-A1.",
+    "2026-10-01T03:12:00: Successful login for ali.khan from unknown location and IP 185.220.101.4 on DEV-X9.",
+    "2026-10-01T03:20:00: Download of /eng/source_code.zip on DEV-X9.",
+    "2026-10-01T03:22:00: Download of /eng/api_keys.txt on DEV-X9."
+  ],
+  "evidence": [
+    "Login from unknown location using IP 185.220.101.4 associated with TOR.",
+    "Sensitive files /eng/source_code.zip and /eng/api_keys.txt downloaded from unknown device DEV-X9."
+  ],
+  "unknowns": [
+    "Whether the account holder performed the login from IP 185.220.101.4.",
+    "Full scope of data exfiltrated from DEV-X9."
+  ]
+}

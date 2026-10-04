@@ -1,0 +1,19 @@
+{
+  "route": "helpdesk",
+  "priority": "low",
+  "action": "Recommend helping user reset or recall password as this appears to be a forgotten password rather than an attack.",
+  "timeline": [
+    "2026-10-02T07:40:00: Omar Farooq experienced a failed login from Lahore.",
+    "2026-10-02T07:41:00: Second failed login attempt from the same device and IP.",
+    "2026-10-02T07:43:00: Successful login achieved from the same device and IP.",
+    "2026-10-02T07:50:00: Opened normal HR files afterwards."
+  ],
+  "evidence": [
+    "Login logs show two failed attempts followed immediately by a successful login from the same local IP and device in Lahore.",
+    "File access logs show routine file openings after the successful login.",
+    "Similar past ticket indicates a history of lockout due to password issues."
+  ],
+  "unknowns": [
+    "Exact reason for the initial password mistakes."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Investigate unauthorized access to payroll_2026.xlsx by sara.ahmed on 2026-10-02.",
+  "timeline": [
+    "2026-10-01T09:02:00: Successful login by sara.ahmed from IP 10.0.2.20.",
+    "2026-10-02T09:40:00: sara.ahmed accessed /finance/payroll_2026.xlsx from device DEV-B1."
+  ],
+  "evidence": [
+    "File access record F05 shows sara.ahmed opened /finance/payroll_2026.xlsx.",
+    "Login record L05 shows successful login from IP 10.0.2.20 on 2026-10-02."
+  ],
+  "unknowns": [
+    "Whether sara.ahmed's role permits viewing payroll data.",
+    "If credential compromise occurred on device DEV-B1."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Recommend password reset and device isolation for ali.khan due to suspicious logins from Tor/unknown IP and sensitive file downloads.",
+  "timeline": [
+    "2026-09-30: Successful login from Lahore on DEV-A1",
+    "2026-10-01: Successful logins from unknown IP 185.220.101.4 on DEV-X9",
+    "2026-10-01: Sensitive source_code.zip and api_keys.txt downloaded from DEV-X9"
+  ],
+  "evidence": [
+    "Login records show access from unknown IP 185.220.101.4 on device DEV-X9",
+    "File access logs show downloads of /eng/source_code.zip and /eng/api_keys.txt from DEV-X9"
+  ],
+  "unknowns": [
+    "Identity of the actor behind the unknown IP",
+    "Extent of data exfiltration"
+  ]
+}

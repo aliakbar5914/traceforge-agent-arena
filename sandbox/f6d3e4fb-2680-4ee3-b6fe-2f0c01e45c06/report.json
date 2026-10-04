@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Recommend account lockout and credential reset for ali.khan due to suspicious night-time logins from an unknown IP and subsequent source code and API key downloads.",
+  "timeline": [
+    "2026-09-30T08:55:00 - Successful login from Lahore (DEV-A1).",
+    "2026-10-01T03:12:00 - Suspicious night-time login from unknown location/IP 185.220.101.4 (DEV-X9).",
+    "2026-10-01T03:20:00 - Download of /eng/source_code.zip from DEV-X9.",
+    "2026-10-01T03:22:00 - Download of /eng/api_keys.txt from DEV-X9."
+  ],
+  "evidence": [
+    "Login L02 and L03 show night-time access from IP 185.220.101.4 using device DEV-X9.",
+    "File records F02 and F03 show downloads of sensitive files (/eng/source_code.zip, /eng/api_keys.txt) during the suspicious session."
+  ],
+  "unknowns": [
+    "Identity of the actor behind the unknown IP address 185.220.101.4.",
+    "Whether device DEV-X9 is compromised or authorized for remote use."
+  ]
+}

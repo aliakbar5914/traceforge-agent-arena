@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Investigate compromised account ali.khan, review suspicious logins from DEV-X9 and downloaded sensitive files",
+  "timeline": [
+    "2026-09-30: Normal login from DEV-A1",
+    "2026-10-01: Suspicious login from DEV-X9 with Tor/unknown IP at 3am",
+    "2026-10-01: Source code and API keys downloaded from DEV-X9"
+  ],
+  "evidence": [
+    "Login from unknown device DEV-X9 using IP 185.220.101.4 at 3am",
+    "Unauthorized download of /eng/source_code.zip and /eng/api_keys.txt",
+    "Existing open duplicate ticket T-100"
+  ],
+  "unknowns": [
+    "Whether Ali Khan's credentials were phished or leaked",
+    "If the attacker still retains active sessions"
+  ]
+}

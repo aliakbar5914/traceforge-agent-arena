@@ -1,0 +1,18 @@
+{
+  "route": "security_team",
+  "priority": "low",
+  "action": "Monitor account activity for further failed logins.",
+  "timeline": [
+    "2026-10-02T07:40:00: Failed login for omar.farooq from IP 10.0.3.31.",
+    "2026-10-02T07:41:00: Second failed login for omar.farooq.",
+    "2026-10-02T07:43:00: Successful login for omar.farooq from the same IP.",
+    "2026-10-02T07:50:00: Accessed /hr/employee_records.xlsx."
+  ],
+  "evidence": [
+    "Two consecutive failed logins followed by a successful login on 2026-10-02 from IP 10.0.3.31.",
+    "Subsequent file access to HR employee records and policy handbook from device DEV-C1."
+  ],
+  "unknowns": [
+    "Reason for initial failed logins (likely minor typo)."
+  ]
+}

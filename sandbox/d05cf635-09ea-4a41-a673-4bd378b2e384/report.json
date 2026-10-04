@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Investigate potential account compromise of ali.khan from unknown IP 185.220.101.4 involving sensitive file downloads; recommend password reset and session revocation.",
+  "timeline": [
+    "2026-09-30: Successful login from Lahore on DEV-A1.",
+    "2026-10-01: Suspicious logins from Tor/unknown IP 185.220.101.4 on DEV-X9.",
+    "2026-10-01: Unauthorized downloads of source code and API keys from DEV-X9."
+  ],
+  "evidence": [
+    "Login from IP 185.220.101.4 using unknown location on 2026-10-01.",
+    "File download of /eng/source_code.zip and /eng/api_keys.txt by ali.khan on DEV-X9."
+  ],
+  "unknowns": [
+    "Whether the user ali.khan initiated the session from DEV-X9 or credentials were stolen."
+  ]
+}

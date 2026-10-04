@@ -1,0 +1,19 @@
+{
+  "route": "helpdesk",
+  "priority": "low",
+  "action": "Inform user that login logs show standard failed attempts followed by a successful login from the same local IP and device, consistent with a forgotten password.",
+  "timeline": [
+    "2026-10-02T07:40:00: Failed login from 10.0.3.31 on DEV-C1.",
+    "2026-10-02T07:41:00: Failed login from 10.0.3.31 on DEV-C1.",
+    "2026-10-02T07:43:00: Successful login from 10.0.3.31 on DEV-C1.",
+    "2026-10-02T07:50:00: Opened /hr/employee_records.xlsx."
+  ],
+  "evidence": [
+    "Login records show two failed attempts closely followed by a successful login from the same internal IP (10.0.3.31) and device (DEV-C1).",
+    "File access activity shortly after login involves routine internal HR documents.",
+    "A past ticket T-101 indicates similar minor password lockout issues."
+  ],
+  "unknowns": [
+    "Exact reason for the initial mistyped passwords."
+  ]
+}

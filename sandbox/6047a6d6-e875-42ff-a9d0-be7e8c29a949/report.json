@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Investigate potential account compromise of ali.khan involving suspicious night-time logins and data downloads from an unknown location.",
+  "timeline": [
+    "2026-09-30T08:55:00: Normal login from Lahore on DEV-A1.",
+    "2026-10-01T03:12:00: Suspicious login from unknown location via Tor/proxy IP 185.220.101.4 on DEV-X9.",
+    "2026-10-01T03:20:00: Source code and API keys downloaded from DEV-X9."
+  ],
+  "evidence": [
+    "Night-time login at 03:12 UTC on 2026-10-01 from IP 185.220.101.4 (Unknown location).",
+    "Unauthorized or suspicious file downloads: /eng/source_code.zip and /eng/api_keys.txt during the night session."
+  ],
+  "unknowns": [
+    "Whether the user ali.khan initiated the night session or credentials were stolen."
+  ]
+}

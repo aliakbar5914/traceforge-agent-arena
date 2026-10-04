@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Review existing open ticket T-100 regarding suspicious night-time logins from unknown device DEV-X9 involving sensitive source code and API key downloads.",
+  "timeline": [
+    "2026-09-30: Normal login from Lahore on DEV-A1.",
+    "2026-10-01: Suspicious night-time login from unknown location on DEV-X9.",
+    "2026-10-01: Sensitive files downloaded (/eng/source_code.zip, /eng/api_keys.txt) from DEV-X9.",
+    "2026-10-02: Normal activity on DEV-A1."
+  ],
+  "evidence": [
+    "Ticket T-100 is already open for ali.khan regarding a suspicious night-time login.",
+    "Login records show successful logins from an unknown location and device DEV-X9 at 03:12 on 2026-10-01.",
+    "File access logs show downloads of source code and API keys during the night-time session."
+  ],
+  "unknowns": [
+    "Whether the user ali.khan initiated the DEV-X9 session or credentials were compromised."
+  ]
+}

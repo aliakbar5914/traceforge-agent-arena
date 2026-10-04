@@ -1,0 +1,18 @@
+{
+  "route": "helpdesk",
+  "priority": "low",
+  "action": "Review completed; standard file access observed for sara.ahmed.",
+  "timeline": [
+    "2026-10-01: Successful login from Lahore on DEV-B1.",
+    "2026-10-01: Opened /finance/q3_report.xlsx.",
+    "2026-10-02: Successful login from Lahore on DEV-B1.",
+    "2026-10-02: Opened /finance/payroll_2026.xlsx and /finance/vendor_list.xlsx."
+  ],
+  "evidence": [
+    "Login records show normal internal access from Lahore.",
+    "File access logs show routine business document opening."
+  ],
+  "unknowns": [
+    "No suspicious indicators found."
+  ]
+}

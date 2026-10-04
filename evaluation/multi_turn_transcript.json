@@ -1,0 +1,27 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "session_reset_after": true,
+  "passed": true,
+  "transcript": [
+    {
+      "user": "Something looks wrong with my account.",
+      "status": "needs_clarification",
+      "stop_reason": "missing_information",
+      "agent": "Could you please provide your username or account ID so I can investigate the issue with your account?",
+      "tools": [],
+      "steps": 1
+    },
+    {
+      "user": "ali.khan",
+      "status": "completed",
+      "stop_reason": "goal_completed",
+      "agent": "Investigation complete. The sandbox report has been written indicating a high-priority security incident for account ali.khan.\nRoute: security_team | Priority: critical\nNext action: Investigate account compromise. Recommend locking ali.khan and revoking sessions due to unauthorized access from an unknown IP and device downloading sensitive files.\nEvidence:\n- Login from Tor/unknown location IP 185.220.101.4 using device DEV-X9.\n- Sensitive file downloads including source code and API keys on 2026-10-01.\nUnknowns:\n- Whether the user initiated the login from DEV-X9 or if credentials were stolen.",
+      "tools": [
+        "search_login_logs",
+        "search_file_access_logs",
+        "write_sandbox_report"
+      ],
+      "steps": 4
+    }
+  ]
+}

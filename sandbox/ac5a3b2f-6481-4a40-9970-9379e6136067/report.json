@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Recommend account suspension and credential reset for ali.khan due to suspicious night-time logins from Tor exit node IP and unauthorized downloads of sensitive files.",
+  "timeline": [
+    "2026-09-30: Normal login from Lahore and file open on DEV-A1.",
+    "2026-10-01: Suspicious night-time logins from IP 185.220.101.4 (Tor exit node) on DEV-X9.",
+    "2026-10-01: Unauthorized downloads of source_code.zip and api_keys.txt during night-time session.",
+    "2026-10-02: Normal login and readme.md accessed on DEV-A1."
+  ],
+  "evidence": [
+    "Login records show successful logins from unknown location and IP 185.220.101.4 at 03:12 and 03:14 on 2026-10-01.",
+    "File access logs show downloads of /eng/source_code.zip and /eng/api_keys.txt from DEV-X9 at 03:20 and 03:22 on 2026-10-01."
+  ],
+  "unknowns": [
+    "Whether device DEV-X9 is compromised or if credentials were stolen.",
+    "Whether the downloads were exfiltrated externally."
+  ]
+}

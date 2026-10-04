@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Investigate suspicious login from unknown IP and unauthorized download of source code and API keys.",
+  "timeline": [
+    "2026-09-30: Normal login from Lahore on DEV-A1.",
+    "2026-10-01: Suspicious login from unknown IP 185.220.101.4 on DEV-X9.",
+    "2026-10-01: Sensitive files downloaded from DEV-X9."
+  ],
+  "evidence": [
+    "Login records show successful authentication from unknown IP 185.220.101.4.",
+    "File access logs show downloads of /eng/source_code.zip and /eng/api_keys.txt from DEV-X9."
+  ],
+  "unknowns": [
+    "Whether ali.khan's credentials were compromised or if this was an authorized access session."
+  ]
+}

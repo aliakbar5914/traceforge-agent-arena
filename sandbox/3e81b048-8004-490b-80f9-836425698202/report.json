@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Investigate unauthorized payroll file access by Sara Ahmed and verify access control permissions.",
+  "timeline": [
+    "2026-10-01: Sara Ahmed logged in successfully from Lahore on DEV-B1 and opened q3_report.xlsx.",
+    "2026-10-02: Sara Ahmed logged in successfully and opened payroll_2026.xlsx and vendor_list.xlsx."
+  ],
+  "evidence": [
+    "File access log shows sara.ahmed opened /finance/payroll_2026.xlsx on 2026-10-02.",
+    "Login logs show normal logins from Lahore IP 10.0.2.20 on DEV-B1."
+  ],
+  "unknowns": [
+    "Whether Sara Ahmed's role requires access to finance files.",
+    "If any unauthorized data exfiltration occurred beyond opening the file."
+  ]
+}

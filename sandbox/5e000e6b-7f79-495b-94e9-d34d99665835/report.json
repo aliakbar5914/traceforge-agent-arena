@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Investigate potential account compromise and data exfiltration from device DEV-X9; link to existing ticket T-100.",
+  "timeline": [
+    "2026-09-30: Normal login from Lahore on DEV-A1.",
+    "2026-10-01: Suspicious night logins from unknown IP on DEV-X9 with source code and API keys downloaded.",
+    "2026-10-02: Normal activity on DEV-A1."
+  ],
+  "evidence": [
+    "Duplicate ticket T-100 already exists regarding suspicious login.",
+    "Login records show successful logins from IP 185.220.101.4 on DEV-X9 at 03:12 and 03:14 on 2026-10-01.",
+    "File access logs show downloads of /eng/source_code.zip and /eng/api_keys.txt from DEV-X9."
+  ],
+  "unknowns": [
+    "Identity of the actor behind the unknown IP 185.220.101.4.",
+    "Whether device DEV-X9 is authorized or compromised."
+  ]
+}

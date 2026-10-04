@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Recommend immediate password reset and account revocation for ali.khan due to suspicious logins from Tor exit node IP and download of sensitive files.",
+  "timeline": [
+    "2026-09-30: Successful login from Lahore (DEV-A1).",
+    "2026-10-01: Successful logins from Tor exit node IP 185.220.101.4 (DEV-X9).",
+    "2026-10-01: Sensitive files downloaded from DEV-X9 including source code and API keys."
+  ],
+  "evidence": [
+    "Login from IP 185.220.101.4 associated with an unknown location.",
+    "Download of /eng/source_code.zip and /eng/api_keys.txt from unrecognized device DEV-X9."
+  ],
+  "unknowns": [
+    "Whether the device DEV-X9 belongs to the user or was compromised."
+  ]
+}

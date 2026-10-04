@@ -1,0 +1,17 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Recommend account suspension and password reset due to unauthorized login from unknown device and IP downloading sensitive files.",
+  "timeline": [
+    "2026-09-30: Normal login from Lahore on DEV-A1.",
+    "2026-10-01: Suspicious logins from unknown location and IP (185.220.101.4) on DEV-X9.",
+    "2026-10-01: Sensitive files downloaded (/eng/source_code.zip, /eng/api_keys.txt) from DEV-X9."
+  ],
+  "evidence": [
+    "Login records show successful authentication from Tor/unknown IP 185.220.101.4 on DEV-X9.",
+    "File access logs show source code and API keys downloaded during the suspicious session."
+  ],
+  "unknowns": [
+    "Exact initial compromise vector for credentials."
+  ]
+}

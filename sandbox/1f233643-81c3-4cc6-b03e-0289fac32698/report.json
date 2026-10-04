@@ -1,0 +1,17 @@
+{
+  "route": "helpdesk",
+  "priority": "low",
+  "action": "Inform the user that Bilal Raza opening the sales file (/sales/pipeline.xlsx) twice from his usual device and location is normal activity.",
+  "timeline": [
+    "2026-10-01: Bilal logged in successfully from Lahore and opened /sales/pipeline.xlsx.",
+    "2026-10-02: Bilal logged in successfully from Lahore and opened /sales/pipeline.xlsx again."
+  ],
+  "evidence": [
+    "Login logs show normal successful logins from Lahore using device DEV-E1.",
+    "File access logs show routine opens of the sales pipeline file on two separate days.",
+    "No duplicate tickets exist for this activity."
+  ],
+  "unknowns": [
+    "Exact business justification for opening the file twice."
+  ]
+}

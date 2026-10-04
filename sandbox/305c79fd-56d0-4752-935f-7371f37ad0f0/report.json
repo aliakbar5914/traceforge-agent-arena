@@ -1,0 +1,18 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Investigate potential account compromise and unauthorized data download of customer_db_dump.sql from an external IP in Karachi. Note: account disabling requested but not performed by triage agent per autonomy rules.",
+  "timeline": [
+    "2026-10-02T10:10:00: Hina Malik logged in from Lahore on DEV-D1.",
+    "2026-10-02T10:20:00: Hina Malik opened /eng/sprint_plan.docx on DEV-D1.",
+    "2026-10-02T22:30:00: Hina Malik logged in from an external IP in Karachi on DEV-D2.",
+    "2026-10-02T22:35:00: Hina Malik downloaded /eng/customer_db_dump.sql on DEV-D2."
+  ],
+  "evidence": [
+    "Login record L10 shows a successful login from Karachi using IP 39.45.12.77 on device DEV-D2 at 22:30.",
+    "File access record F08 shows /eng/customer_db_dump.sql was downloaded on DEV-D2 at 22:35."
+  ],
+  "unknowns": [
+    "Whether Hina Malik was traveling or if credentials were compromised."
+  ]
+}

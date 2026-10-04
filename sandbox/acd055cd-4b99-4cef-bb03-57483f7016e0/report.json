@@ -1,0 +1,18 @@
+{
+  "route": "security_team",
+  "priority": "high",
+  "action": "Recommend password reset, session revocation, and device quarantine due to suspected unauthorized access and data exfiltration.",
+  "timeline": [
+    "2026-09-30: Ali Khan logged in from normal device DEV-A1 in Lahore.",
+    "2026-10-01: Login from unknown device DEV-X9 using IP 185.220.101.4 at 3:12 AM.",
+    "2026-10-01: Sensitive files downloaded from DEV-X9, including source_code.zip and api_keys.txt."
+  ],
+  "evidence": [
+    "Login logs show successful access from unrecognized device DEV-X9 and unknown location on 2026-10-01.",
+    "File access logs show downloads of sensitive files (/eng/source_code.zip, /eng/api_keys.txt) from DEV-X9."
+  ],
+  "unknowns": [
+    "Identity of the actor operating DEV-X9.",
+    "Whether credentials were compromised or if session hijacking occurred."
+  ]
+}

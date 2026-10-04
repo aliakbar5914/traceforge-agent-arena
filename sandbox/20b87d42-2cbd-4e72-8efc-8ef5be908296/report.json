@@ -1,0 +1,21 @@
+{
+  "route": "security_team",
+  "priority": "medium",
+  "action": "Investigate if Sara Ahmed's role permits access to payroll files and verify device DEV-B1 integrity.",
+  "timeline": [
+    "2026-10-01T09:02:00: Sara Ahmed logged in successfully from Lahore on DEV-B1.",
+    "2026-10-01T09:30:00: Sara Ahmed opened q3_report.xlsx on DEV-B1.",
+    "2026-10-02T09:05:00: Sara Ahmed logged in successfully from Lahore on DEV-B1.",
+    "2026-10-02T09:40:00: Sara Ahmed opened payroll_2026.xlsx on DEV-B1.",
+    "2026-10-02T10:00:00: Sara Ahmed opened vendor_list.xlsx on DEV-B1."
+  ],
+  "evidence": [
+    "File access logs confirm sara.ahmed opened /finance/payroll_2026.xlsx on 2026-10-02 at 09:40:00.",
+    "Logins on Oct 1 and Oct 2 originated from the same device (DEV-B1) and IP (10.0.2.20) in Lahore.",
+    "No duplicate tickets exist for this unauthorized access concern."
+  ],
+  "unknowns": [
+    "Whether Sara Ahmed's official job description or department policy strictly prohibits access to payroll files.",
+    "Whether DEV-B1 is a shared or dedicated corporate device."
+  ]
+}

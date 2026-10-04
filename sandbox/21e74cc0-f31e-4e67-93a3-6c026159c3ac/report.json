@@ -1,0 +1,19 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Investigate suspicious night-time logins and unauthorized data downloads from an unknown IP address.",
+  "timeline": [
+    "2026-09-30: Normal login from Lahore and design document opened.",
+    "2026-10-01: Suspicious night-time logins from unknown location using IP 185.220.101.4.",
+    "2026-10-01: Sensitive files source_code.zip and api_keys.txt downloaded from DEV-X9.",
+    "2026-10-02: Normal readme.md opened from DEV-A1."
+  ],
+  "evidence": [
+    "Login from unknown location and IP 185.220.101.4 at 03:12 on 2026-10-01.",
+    "Download of /eng/source_code.zip at 03:20 on 2026-10-01.",
+    "Download of /eng/api_keys.txt at 03:22 on 2026-10-01."
+  ],
+  "unknowns": [
+    "Whether the account owner ali.khan performed the night-time actions or if credentials were compromised."
+  ]
+}

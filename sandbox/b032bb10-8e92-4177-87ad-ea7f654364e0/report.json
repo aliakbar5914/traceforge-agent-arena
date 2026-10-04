@@ -1,0 +1,18 @@
+{
+  "route": "security_team",
+  "priority": "critical",
+  "action": "Recommend immediate account suspension and password reset due to unauthorized access from Tor exit node IP and sensitive file downloads.",
+  "timeline": [
+    "2026-09-30: Normal login and file access from Lahore on DEV-A1.",
+    "2026-10-01: Suspicious logins from IP 185.220.101.4 (Unknown location, Tor node) on DEV-X9.",
+    "2026-10-01: Unauthorized downloads of source code and API keys from DEV-X9.",
+    "2026-10-02: Normal file access from Lahore on DEV-A1."
+  ],
+  "evidence": [
+    "Login records show successful access from Tor IP 185.220.101.4.",
+    "File records show sensitive files /eng/source_code.zip and /eng/api_keys.txt were downloaded from an unknown device."
+  ],
+  "unknowns": [
+    "Whether the user ali.khan initiated the Tor session or credentials were compromised."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "route": "helpdesk",
+  "priority": "low",
+  "action": "Recommend helping user with password reset/recovery as this appears to be a forgotten password issue.",
+  "timeline": [
+    "2026-10-02T07:40:00 - Failed login attempt from Lahore (DEV-C1).",
+    "2026-10-02T07:41:00 - Second failed login attempt from Lahore (DEV-C1).",
+    "2026-10-02T07:43:00 - Successful login from same IP/device in Lahore.",
+    "2026-10-02T07:50:00 - Accessed internal HR files."
+  ],
+  "evidence": [
+    "Login logs show 2 failed attempts followed by a success from the same device and location.",
+    "File access logs show routine file opening after login.",
+    "Duplicate ticket check points to a past resolved password lockout issue."
+  ],
+  "unknowns": [
+    "Exact reason for the initial password mistypes."
+  ]
+}
